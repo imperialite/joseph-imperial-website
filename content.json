@@ -135,6 +135,10 @@
     {
       "outlet": "The New York Times",
       "html": "Our Humanity's Last Exam (HLE) benchmark <a href=\"https://www.nytimes.com/2025/01/23/technology/ai-test-humanitys-last-exam.html\" target=\"_blank\" rel=\"noopener noreferrer\">featured</a> on The New York Times."
+    },
+    {
+      "outlet": "AIHub",
+      "html": "<a href=\"https://aihub.org/2026/12/04/evaluating-legal-compliance-of-ai-agents-in-website-scraping/\" target=\"_blank\" rel=\"noopener noreferrer\">Interview</a> with AIHub about my ScrapeBench paper accepted at NeurIPS 2026 (Evaluations and Datasets Track)."
     }
   ],
   "socials": [
